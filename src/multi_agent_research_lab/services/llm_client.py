@@ -29,7 +29,7 @@ class LLMClient:
         self._model = settings.llm_model or settings.openai_model
         if not api_key:
             raise StudentTodoError("TODO(student): set LLM_API_KEY (or OPENAI_API_KEY) in .env")
-        self._client = OpenAI(api_key=api_key, base_url=settings.llm_base_url)
+        self._client = OpenAI(api_key=api_key, base_url=settings.llm_base_url or None)
 
     @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, min=1, max=10))
     def complete(self, system_prompt: str, user_prompt: str) -> LLMResponse:

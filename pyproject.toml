@@ -57,6 +57,6 @@ warn_unused_configs = true
 mypy_path = "src"
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
+pythonpath = ["src", "."]
 testpaths = ["tests"]
 addopts = "-q"

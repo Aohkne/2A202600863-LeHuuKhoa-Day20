@@ -1,0 +1,161 @@
+{
+  "request": {
+    "query": "Research GraphRAG state-of-the-art and write a short summary",
+    "max_sources": 5,
+    "audience": "technical learners"
+  },
+  "iteration": 5,
+  "route_history": [
+    "researcher",
+    "analyst",
+    "writer",
+    "critic",
+    "done"
+  ],
+  "sources": [
+    {
+      "title": "Mock source 1 for 'Research GraphRAG state-of-the-art and write a short summary'",
+      "url": "https://example.invalid/mock-source/1",
+      "snippet": "Placeholder summary #1 about 'Research GraphRAG state-of-the-art and write a short summary'. Configure TAVILY_API_KEY for real web results.",
+      "metadata": {
+        "mock": true
+      }
+    },
+    {
+      "title": "Mock source 2 for 'Research GraphRAG state-of-the-art and write a short summary'",
+      "url": "https://example.invalid/mock-source/2",
+      "snippet": "Placeholder summary #2 about 'Research GraphRAG state-of-the-art and write a short summary'. Configure TAVILY_API_KEY for real web results.",
+      "metadata": {
+        "mock": true
+      }
+    },
+    {
+      "title": "Mock source 3 for 'Research GraphRAG state-of-the-art and write a short summary'",
+      "url": "https://example.invalid/mock-source/3",
+      "snippet": "Placeholder summary #3 about 'Research GraphRAG state-of-the-art and write a short summary'. Configure TAVILY_API_KEY for real web results.",
+      "metadata": {
+        "mock": true
+      }
+    },
+    {
+      "title": "Mock source 4 for 'Research GraphRAG state-of-the-art and write a short summary'",
+      "url": "https://example.invalid/mock-source/4",
+      "snippet": "Placeholder summary #4 about 'Research GraphRAG state-of-the-art and write a short summary'. Configure TAVILY_API_KEY for real web results.",
+      "metadata": {
+        "mock": true
+      }
+    },
+    {
+      "title": "Mock source 5 for 'Research GraphRAG state-of-the-art and write a short summary'",
+      "url": "https://example.invalid/mock-source/5",
+      "snippet": "Placeholder summary #5 about 'Research GraphRAG state-of-the-art and write a short summary'. Configure TAVILY_API_KEY for real web results.",
+      "metadata": {
+        "mock": true
+      }
+    }
+  ],
+  "research_notes": "The sources provided do not contain actual information about GraphRAG or its state-of-the-art research. They are placeholders and do not provide relevant data or insights to summarize. Therefore, I cannot provide a summary or research notes on this topic. Please check for sources that contain detailed information on GraphRAG or provide specific details if available.",
+  "analysis_notes": "Key Claims:\n- The sources reviewed do not contain relevant information about GraphRAG or its state-of-the-art research.\n\nConflicting Viewpoints:\n- There are no conflicting viewpoints to report, as all sources consistently indicate a lack of relevant information.\n\nWeak Evidence:\n- The claim that the sources are placeholders lacks specific examples or citation markers for validation, which weakens the evidence for the assertion.",
+  "final_answer": "Currently, there appears to be a lack of accessible information regarding GraphRAG and its state-of-the-art developments. The sources reviewed are primarily placeholders and do not provide substantial insights or research findings pertaining to this topic. As such, it is difficult to summarize key advancements or features of GraphRAG effectively.\n\nIf you are seeking a deeper understanding of this subject, I recommend consulting more specialized databases or academic journals that focus on advanced graph-based models or related computational techniques. This will ensure that any insights shared are well-supported and relevant to your learning objectives.",
+  "critic_notes": "The final answer accurately reflects the research notes, which emphasize the absence of valid information on GraphRAG. There are no unsupported claims or hallucinations present, and the recommendation to seek specialized databases is appropriate given the lack of data. Additionally, the citation markers are correctly noted as none, with no out-of-range citations. Overall, the final answer maintains coherence with the available source notes.",
+  "agent_results": [
+    {
+      "agent": "researcher",
+      "content": "The sources provided do not contain actual information about GraphRAG or its state-of-the-art research. They are placeholders and do not provide relevant data or insights to summarize. Therefore, I cannot provide a summary or research notes on this topic. Please check for sources that contain detailed information on GraphRAG or provide specific details if available.",
+      "metadata": {
+        "num_sources": 5,
+        "input_tokens": 406,
+        "output_tokens": 67
+      }
+    },
+    {
+      "agent": "analyst",
+      "content": "Key Claims:\n- The sources reviewed do not contain relevant information about GraphRAG or its state-of-the-art research.\n\nConflicting Viewpoints:\n- There are no conflicting viewpoints to report, as all sources consistently indicate a lack of relevant information.\n\nWeak Evidence:\n- The claim that the sources are placeholders lacks specific examples or citation markers for validation, which weakens the evidence for the assertion.",
+      "metadata": {
+        "input_tokens": 161,
+        "output_tokens": 78
+      }
+    },
+    {
+      "agent": "writer",
+      "content": "Currently, there appears to be a lack of accessible information regarding GraphRAG and its state-of-the-art developments. The sources reviewed are primarily placeholders and do not provide substantial insights or research findings pertaining to this topic. As such, it is difficult to summarize key advancements or features of GraphRAG effectively.\n\nIf you are seeking a deeper understanding of this subject, I recommend consulting more specialized databases or academic journals that focus on advanced graph-based models or related computational techniques. This will ensure that any insights shared are well-supported and relevant to your learning objectives.",
+      "metadata": {
+        "input_tokens": 233,
+        "output_tokens": 110
+      }
+    },
+    {
+      "agent": "critic",
+      "content": "The final answer accurately reflects the research notes, which emphasize the absence of valid information on GraphRAG. There are no unsupported claims or hallucinations present, and the recommendation to seek specialized databases is appropriate given the lack of data. Additionally, the citation markers are correctly noted as none, with no out-of-range citations. Overall, the final answer maintains coherence with the available source notes.",
+      "metadata": {
+        "citation_coverage": 0.0,
+        "out_of_range_citations": [],
+        "input_tokens": 262,
+        "output_tokens": 77
+      }
+    }
+  ],
+  "trace": [
+    {
+      "name": "supervisor.decision",
+      "payload": {
+        "route": "researcher",
+        "iteration": 1
+      }
+    },
+    {
+      "name": "researcher.run",
+      "payload": {
+        "num_sources": 5,
+        "notes_chars": 368
+      }
+    },
+    {
+      "name": "supervisor.decision",
+      "payload": {
+        "route": "analyst",
+        "iteration": 2
+      }
+    },
+    {
+      "name": "analyst.run",
+      "payload": {
+        "notes_chars": 430
+      }
+    },
+    {
+      "name": "supervisor.decision",
+      "payload": {
+        "route": "writer",
+        "iteration": 3
+      }
+    },
+    {
+      "name": "writer.run",
+      "payload": {
+        "answer_chars": 661
+      }
+    },
+    {
+      "name": "supervisor.decision",
+      "payload": {
+        "route": "critic",
+        "iteration": 4
+      }
+    },
+    {
+      "name": "critic.run",
+      "payload": {
+        "citation_coverage": 0.0
+      }
+    },
+    {
+      "name": "supervisor.decision",
+      "payload": {
+        "route": "done",
+        "iteration": 5
+      }
+    }
+  ],
+  "errors": []
+}
